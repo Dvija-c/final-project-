@@ -1,10 +1,4 @@
-"""
-FinTrack - console (terminal) version.
-Run with:  python main.py
 
-All the logic lives in fintrack.py (Transaction + BudgetTracker classes).
-This file is only the menu loop and the input prompts.
-"""
 from fintrack import (
     BudgetTracker, MONTHS, format_currency, format_date, parse_date,
 )
@@ -19,7 +13,6 @@ DEFAULT_REPORT_FILE = "fintrack_report.txt"
 # ---------------------------------------------------------------------------
 
 def get_valid_amount(prompt: str) -> float:
-    """Keep asking until the user types a valid number (indefinite loop)."""
     while True:
         text = input(prompt).strip().replace("$", "").replace(",", "")
         try:
@@ -29,7 +22,6 @@ def get_valid_amount(prompt: str) -> float:
 
 
 def get_valid_date(prompt: str) -> str:
-    """Keep asking until the user types a real MM/DD/YYYY date."""
     while True:
         text = input(prompt).strip()
         try:
@@ -93,7 +85,6 @@ def add_transaction(tracker: BudgetTracker) -> None:
 
 
 def ask_period() -> tuple:
-    """Ask for a month like 03/2026. Blank = all time. Returns (year, month)."""
     while True:
         text = input("Month as MM/YYYY (Enter for all time): ").strip()
         if text == "":
@@ -235,7 +226,7 @@ def main() -> None:
     print("Welcome to FinTrack - your personal budget tracker.")
 
     running = True
-    while running:                      # runs until the user chooses Quit
+    while running:                     
         print_menu()
         choice = input("Choose an option (1-12): ").strip()
 
