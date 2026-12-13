@@ -43,5 +43,5 @@
 ## Refund and Return Management
 [View Screenshot](refundr%20and%20eturn.png)
 
-![Refund and Return Management](refundr%20and%20eturn.png)
+![Refund and Return Management](refundr%20and%20eturn.png)eturn.png)
 
